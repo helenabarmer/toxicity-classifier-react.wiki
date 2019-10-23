@@ -1,5 +1,5 @@
 1. Create a new repository on GitHub
-2.Create a folder on your computer where you will keep your coding projects
+2. Create a folder on your computer where you will keep your coding projects
 Example: `C:\Users\Helena\Dev\ `
 3.	Open the command line
 4.	Go to the folder where you keep your projects
