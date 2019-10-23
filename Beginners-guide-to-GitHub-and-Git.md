@@ -1,4 +1,4 @@
-# Beginners guide to GitHub and Git 
+# Git Using Windows Command Prompt and Visual Studio Code
 * Create a new repository on GitHub
 * Create a folder on your computer where you will keep your coding projects
 * Example: `C:\Users\Helena\Dev\ `
