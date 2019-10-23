@@ -5,8 +5,8 @@
 * Open the command line
 * Go to the folder where you keep your projects
 * Use `cd` for changing directory
-* `cd..` to move out from folder
-* ` cd` to move into folder
+> `cd..` to move out from folder,
+> ` cd` to move into folder
 * To clone your repository from GitHub to your local folder example `C:\Users\Helena\Dev\` and:
 * `git clone https://github.com/helenabarmer/toxicity-classifier.git`
 * Open Visual Studio Code and open the folder you have cloned from GitHub
