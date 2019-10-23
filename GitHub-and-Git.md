@@ -17,7 +17,9 @@ Example: `C:\Users\Helena\Dev\ `
 12.	`git commit -m “My first commit”` // Commit message
 13.	`git push` // Push to GitHub
 14.	`git status ` // Check if you managed to push your code successfully
+15. If you have made local changes in your repository make sure to do `git pull` before you do `git push`. 
 
-**If you are making local changes in your repository make sure to do `git pull` before you do `git push`.**
 **This example is only applicable if you are managing a repository on your own.**
+
+
 
