@@ -13,7 +13,7 @@
 * Do your coding
 * Open the terminal in Visual Studio Code
 * Cd into the current project (ex `cd toxicity-classifier`)
-* `git add . a` // Adds all new files, if you only want to add one file use `git add index.html`
+* `git add . ` // Adds all new files, if you only want to add one file use `git add index.html`
 * `git commit -m “My first commit”` // Commit message
 * `git push` // Push to GitHub
 * `git status ` // Check if you managed to push your code successfully
